@@ -1,0 +1,25 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs
+.idea/
+.vscode/
+
+# Temporary files and test documents
+*.tmp
+*.temp
+*.log
+test*.txt
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
